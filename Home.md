@@ -1,6 +1,7 @@
 Welcome to the openisms wiki!
 
 **Vision**
+
 OpenISMS is an attempt to make information security management as simple as possible, but no simpler. 
 
 The goal is create a simple and coherent overview of:
