@@ -44,7 +44,10 @@ The project is opensource. Data is kept in clear text files for easy integration
 0.104: Templates and functions to report global top10 controls
 
 
-Future versions:
+**Future versions:**
+
 Version control
+
 Input validation
+
 Access control
