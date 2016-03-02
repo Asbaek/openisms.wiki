@@ -14,15 +14,23 @@ Download code
 OS X
 
 In Terminal: 
+
 Go to the folder of the downloaded code
+
 type "sudo pip install flask"
+
 type "python openisms.py"
+
 
 Windows
 
 Install Anaconda
+
 Open command line window
+
 Go to folder of the downloaded code
+
 type "python openisms.py"
+
 
 To access the tool, open a browser and go to http://127.0.0.1:5000
