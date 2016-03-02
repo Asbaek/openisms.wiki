@@ -5,32 +5,24 @@ The project is opensource. Data is kept in clear text files for easy integration
 
 **Warning**
 
-Several details are still missing. Some buttons are not working. Proper access control, input validation, version control and several other details are missing.
+Several details are still missing.Proper access control, input validation, version control and several other details are missing.
 
 **Installation**
 
 Download code
 
 OS X
-
-In Terminal: 
-
-Go to the folder of the downloaded code
-
-type "sudo pip install flask"
-
-type "python openisms.py"
+* Open Terminal 
+* Go to the folder of the downloaded code
+* Type "sudo pip install flask" 
+* Type "python openisms.py"
 
 
 Windows
-
-Install Anaconda
-
-Open command line window
-
-Go to folder of the downloaded code
-
-type "python openisms.py"
+* Install Anaconda
+* Open command line window
+* Go to folder of the downloaded code
+* Type "python openisms.py"
 
 
 To access the tool, open a browser and go to http://127.0.0.1:5000
