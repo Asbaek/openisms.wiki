@@ -16,12 +16,11 @@ OS X
 * Go to the folder of the downloaded code
 * Type "sudo pip install flask" 
 * Type "python openisms.py"
-
+* To access the tool, open a browser and go to http://127.0.0.1:5000
 
 Windows
 * Install Anaconda
 * Open command line window
 * Go to folder of the downloaded code
 * Type "python openisms.py"
-
 * To access the tool, open a browser and go to http://127.0.0.1:5000
