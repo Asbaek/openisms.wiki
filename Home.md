@@ -9,7 +9,7 @@ Several details are still missing.Proper access control, input validation, versi
 
 **Installation**
 
-Download code
+* Download code
 
 OS X
 * Open Terminal 
@@ -25,4 +25,4 @@ Windows
 * Type "python openisms.py"
 
 
-To access the tool, open a browser and go to http://127.0.0.1:5000
+* To access the tool, open a browser and go to http://127.0.0.1:5000
