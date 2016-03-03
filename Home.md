@@ -5,7 +5,7 @@ The project is opensource. Data is kept in clear text files for easy integration
 
 **Warning**
 
-Several details are still missing.Proper access control, input validation, version control and several other details are missing.
+Proper access control, input validation, version control and several other details are missing.
 
 **Installation**
 
