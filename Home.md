@@ -11,14 +11,14 @@ Proper access control, input validation, version control and several other detai
 
 * Download code
 
-OS X
+_Linux/OS X_
 * Open Terminal 
 * Go to the folder of the downloaded code
 * Type "sudo pip install flask" 
 * Type "python openisms.py"
 * To access the tool, open a browser and go to http://127.0.0.1:5000
 
-Windows
+_Windows_
 * Install Anaconda
 * Open command line window
 * Go to folder of the downloaded code
