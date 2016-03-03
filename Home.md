@@ -31,4 +31,4 @@ Data is stored in a text file: "/assessments/data.json". It is a good idea to ba
 
 **Configuration**
 
-You can configure openisms by changing the assessments/data.json file. Here you can for example add ISO27001 controls, new containers, change impact priorities etc.
+You can configure openisms by changing the assessments/data.json file. Here you can for example add ISO27001 controls, new containers, change impact priorities etc. ISO27001 controls are not included for license reasons.
