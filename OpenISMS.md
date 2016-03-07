@@ -9,7 +9,8 @@ Proper access control, input validation, version control and several other detai
 
 **Installation**
 
-* Download code (e.g.: git clone https://github.com/Asbaek/openisms.git)
+* Download code
+  e.g.: `git clone https://github.com/Asbaek/openisms.git`
 
 _Linux/OS X_
 * Open Terminal 
