@@ -29,7 +29,7 @@ _Windows_
 
 **Backup**
 
-Data is stored in a text file: "/assessments/data.json". It is a good idea to back it up regularly.
+Data is stored in a text file: "assessments/data.json". It is a good idea to back it up regularly.
 
 **Configuration**
 
